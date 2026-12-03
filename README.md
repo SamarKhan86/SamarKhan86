@@ -1,6 +1,5 @@
 # Hi there, I'm Samar Khan! 👋
 
-🎓 **B.Tech CSE student at KIIT**  
 💻 **CLI enthusiast** — I love working with command-line tools and prefer commands over GUIs  
 🔍 Currently learning **C**, **Data Structures & Algorithms**, and getting started with **Web Development**  
 📝 Challenging myself to **increase my typing speed** (it’s harder than it looks!)  

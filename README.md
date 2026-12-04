@@ -13,9 +13,6 @@
 - If you catch me coding, I’m probably in a terminal somewhere.
 - I believe learning is a journey—making mistakes is part of the process!
 
-## Let’s Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](http://www.linkedin.com/in/md-samar-khan)
 
 ---
 
